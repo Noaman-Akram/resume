@@ -6,16 +6,18 @@
 ---
 
 ## Summary
-Senior Software Engineer. Ex-SAP, ex-Zoho. Two Fortune 500 accounts delivered under clinical compliance and EU data residency. 3rd of 389 teams at the Huawei Developer Competition (2025).
+Senior Software and DevOps Engineer. Ex-SAP, ex-Zoho. Two Fortune 500 accounts delivered under clinical compliance and EU data residency. 3rd of 389 teams at the Huawei Developer Competition (2025).
 
 ---
 
 ## Experience
 
-### **Software Engineer (Contract)** | RJ Cloud
-*May 2026 – Present*
+### **Software Engineer** | RJ Cloud
+*Jan 2026 – Present*
 * Own technical architecture and platform delivery for regulated medtech accounts including Medtronic and Integra Life Sciences.
 * Engineer production systems across Next.js, Node.js, Python, PostgreSQL, AWS, OVH, Wasabi, Docker, SonarQube, and Sentry, ensuring strict healthcare and clinical compliance alongside EU data residency.
+* Run DevOps end to end: Dockerized FastAPI and PostgreSQL services on OVH Linux servers behind Caddy with automated TLS, plus Google Cloud Run (Cloud Build, Artifact Registry) and Cloudflare Pages.
+* Own CI/CD and operations: Git branch flow with preview deploys, automated production deploys, DNS cutovers, error tracking and code-quality gates, system runbooks and monthly IT support reports.
 * Lead cross-functional engineering teams and govern all integration design, platform direction, and release standards.
 
 ### **Technical Solutions Engineer** | Zoho Corporation
@@ -44,7 +46,8 @@ Senior Software Engineer. Ex-SAP, ex-Zoho. Two Fortune 500 accounts delivered un
 * **Frontend:** React.js, Next.js, React Native, TypeScript, Angular, Tailwind CSS
 * **Backend:** Node.js, Python (FastAPI, Django), Deluge, Java (Spring Boot)
 * **Database & AI:** PostgreSQL, pgvector, Supabase, LangChain, Hugging Face, Groq, OpenRouter, MCP, DeepEval, OpenAI
-* **Cloud & DevOps:** AWS, Google Cloud, Huawei Cloud, Cloudflare, Docker, Vercel CI/CD, GitHub Actions, Linux
+* **Cloud & DevOps:** AWS, Google Cloud (Cloud Run, Cloud Build), Huawei Cloud, Cloudflare (Workers, Pages, R2), OVH, Wasabi, Docker, Docker Compose, Caddy, GitHub Actions, Vercel CI/CD, Linux
+* **Monitoring & Quality:** Sentry, SonarQube, UptimeRobot
 
 ---
 
@@ -56,7 +59,7 @@ Senior Software Engineer. Ex-SAP, ex-Zoho. Two Fortune 500 accounts delivered un
 
 ### **[Mappire (3D Expo Indoor Navigator)](https://noemanakram.com/projects/3d-expo-web-app)** | *Three.js, React Three Fiber, WebGL, A&#42; Search, Supabase, PostGIS, Cloudflare Workers, R2, CDN, Docker*
 * Built and deployed Egypt's first 3D event navigation application, owning full-stack architecture and DevOps.
-* Served **30,000+ attendees** across **300+ exhibition booths** at HACE, Africa's largest hospitality expo, at the Egypt International Exhibition Center. Zero downtime.
+* Served **30,000+ attendees** across **300+ exhibition booths** at HACE, Africa's largest hospitality expo, at the Egypt International Exhibition Center. Zero downtime, watched by 10-minute GitHub Actions health checks and UptimeRobot alerts.
 
 ### **[AI Platform for Ministry of Interior](https://noemanakram.com/projects/tekronyx-aip)** | *React Native, Python, FastAPI, Speech-to-Text, LLM Pipeline*
 * Architected an AI officer platform featuring predictive crime analytics, guided voice-to-text report creation, and structured document generation.
